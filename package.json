@@ -1,0 +1,33 @@
+{
+  "name": "upstartinterns-capstone-authenticated-app",
+  "version": "1.0.0",
+  "description": "Secure Student Task Manager with User Authentication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "student-task-manager",
+    "authentication",
+    "nodejs",
+    "express",
+    "postgresql"
+  ],
+  "author": "Shivam Tripathi",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

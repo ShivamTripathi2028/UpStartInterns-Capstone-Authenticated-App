@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Secure Student Task Manager</h1>
+    <p>Organize your work. Achieve your goals.</p>
+  </header>
+
+  <main>
+    <section id="authSection">
+      <div class="card">
+        <h2 id="authTitle">Create Account</h2>
+
+        <form id="authForm">
+          <input id="name" type="text" placeholder="Full Name" required>
+          <input id="email" type="email" placeholder="Email Address" required>
+          <input id="password" type="password" placeholder="Password (minimum 8 characters)" minlength="8" required>
+          <button id="authButton" type="submit">Register</button>
+        </form>
+
+        <p id="authMessage"></p>
+        <p id="switchText">
+          Already have an account?
+          <button id="switchAuth" type="button">Login</button>
+        </p>
+      </div>
+    </section>
+
+    <section id="taskSection" hidden>
+      <div class="dashboard">
+        <div class="topbar">
+          <h2>My Tasks</h2>
+          <button id="logoutButton" type="button">Logout</button>
+        </div>
+
+        <form id="taskForm">
+          <input id="taskTitle" type="text" placeholder="Task title" required maxlength="150">
+          <textarea id="taskDescription" placeholder="Task description"></textarea>
+          <button type="submit">Add Task</button>
+        </form>
+
+        <p id="taskMessage"></p>
+        <div id="taskList"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
